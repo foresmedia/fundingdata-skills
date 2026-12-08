@@ -1,0 +1,29 @@
+{
+  "name": "fundingdata",
+  "version": "0.1.0",
+  "description": "Six skills that use FundingData's cited funding records through its MCP server or REST API: investor shortlist, competitor funding map, verify a funding claim, company funding history, weekly funding digest, VC fund filings watch.",
+  "author": {
+    "name": "Fores Media Limited",
+    "url": "https://fundingdata.com"
+  },
+  "homepage": "https://fundingdata.com",
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/foresmedia/fundingdata-skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://fundingdata.com/privacy",
+  "keywords": [
+    "fundingdata",
+    "startup funding",
+    "venture capital",
+    "funding rounds",
+    "investors",
+    "sec form d",
+    "mcp"
+  ],
+  "mcpServers": {
+    "fundingdata": {
+      "type": "http",
+      "url": "https://fundingdata.com/mcp"
+    }
+  }
+}

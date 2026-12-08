@@ -1,0 +1,15 @@
+{
+  "name": "fundingdata-skills",
+  "owner": {
+    "name": "Fores Media Limited",
+    "url": "https://fundingdata.com"
+  },
+  "description": "Agent skills for startup funding research with FundingData: investor shortlists, competitor funding maps, claim checks, company funding histories, weekly digests and VC fund filings.",
+  "plugins": [
+    {
+      "name": "fundingdata",
+      "source": "./",
+      "description": "Six skills that use FundingData's cited funding records through its MCP server or REST API."
+    }
+  ]
+}
